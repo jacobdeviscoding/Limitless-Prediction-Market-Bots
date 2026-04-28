@@ -1,0 +1,36 @@
+# Moon Dev's Limitless Trading Bot — Python deps
+
+# Limitless SDK (markets, orders, portfolio, websockets)
+limitless-sdk
+
+# Base chain interaction (signing, approvals, balance reads)
+web3>=6.0
+eth-account>=0.10
+eth-abi>=5.0
+
+# HTTP + websockets
+httpx
+aiohttp>=3.11           # python-engineio 4.13+ uses aiohttp.ClientWSTimeout (added in 3.11)
+websockets
+python-socketio[asyncio_client]>=5.16
+
+# Data
+pandas
+numpy
+
+# Env / config
+python-dotenv
+
+# Utility
+rich          # pretty terminal output, Moon Dev's preferred logger
+termcolor
+
+# Optional: Polymarket cross-venue arb
+py-clob-client
+
+# Optional: Pyth oracle for sniper bots
+sseclient-py
+
+# Optional: AI swarm for market matching / probability recalibration
+anthropic
+openai

@@ -1,0 +1,23 @@
+# Moon Dev — keep secrets and noise out of git
+.env
+.env.local
+.env.*.local
+
+__pycache__/
+*.pyc
+*.pyo
+.Python
+venv/
+.venv/
+env/
+
+# Trade logs — keep local for now (uncomment to commit)
+# data/
+
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Notebooks
+.ipynb_checkpoints/
